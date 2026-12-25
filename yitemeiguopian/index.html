@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一特美国片_美国片品牌片库_跨境影视制作服务</title>
+<meta name="description" content="一特美国片专注跨境影片制作与美式风格短片创意，提供品牌片库、案例解析、拍摄流程与行业资讯，助力品牌以真实美国片质感表达故事。">
+<link rel="canonical" href="https://www.yiteamericanfilm.example/">
+<meta property="og:title" content="一特美国片_美国片品牌片库_跨境影视制作服务">
+<meta property="og:description" content="一特美国片专注跨境影片制作与美式风格短片创意，提供品牌片库、案例解析、拍摄流程与行业资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2c4bd6;
+  --brand-dark:#1b3193;
+  --accent:#e6833e;
+  --ink:#1a2033;
+  --muted:#5c6478;
+  --line:#dfe3ee;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,35,90,.08);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.2rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:3px;background:var(--accent);
+}
+nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#e8ecfb;color:var(--brand-dark);outline:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;
+}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#1b3193,#2c4bd6 55%,#4c6cf0);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -45% 40%;width:70%;aspect-ratio:1;
+  background:radial-gradient(circle,rgba(230,131,62,.45),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.25;margin:.2rem 0 1rem;font-weight:800}
+.hero p{color:#dbe3ff;font-size:1.02rem;margin:0 0 1.5rem;max-width:46ch}
+.tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:.6rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:0;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(230,131,62,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);background:#d9742a;outline:none}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);outline:none}
+.hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(9,16,50,.45);border:4px solid rgba(255,255,255,.18)}
+.hero-stats{display:flex;gap:2rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9b8}
+.hero-stats div span{font-size:.84rem;color:#c6d1ff}
+
+/* 通用区块 */
+section{padding:3.4rem 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .5rem;font-weight:800}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(23,35,90,.15);border-color:#bcc7f5}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:.1rem 0 0;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card-media{aspect-ratio:16/9;overflow:hidden;background:#dfe5fb}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:#e8ecfb;border-radius:6px;padding:.15rem .55rem;align-self:flex-start;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem}
+.mini{
+  background:#f0f3fd;border:1px solid var(--line);border-radius:9px;padding:.35rem .7rem;
+  font-size:.82rem;color:var(--muted);transition:background .18s,color .18s,border-color .18s;
+}
+.mini:hover,.mini:focus-visible{background:#e1e8fc;color:var(--brand-dark);outline:none}
+.mini.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input{
+  flex:1 1 220px;max-width:340px;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.filter-bar input:focus{outline:2px solid #b8c5f8;border-color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;color:var(--muted);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;color:var(--muted);padding:1.2rem;text-align:center}
+.empty-tip.show{display:block}
+
+/* 流程 */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  box-shadow:var(--shadow);position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.5rem;font-weight:800;color:#c3cdf6;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* 资讯双语列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem 1.2rem;align-items:flex-start;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#bcc7f5;transform:translateX(4px)}
+.news-date{
+  flex:0 0 72px;text-align:center;border-right:1px solid var(--line);padding-right:.8rem;
+  color:var(--brand);font-weight:700;font-size:.86rem;line-height:1.4;
+}
+.news-item h3{margin:0 0 .25rem;font-size:1rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* 数据条 */
+.metrics{
+  background:linear-gradient(120deg,#1b3193,#2c4bd6);color:#fff;border-radius:22px;
+  padding:2.2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;
+}
+.metrics div strong{display:block;font-size:1.8rem;color:#ffd0a8}
+.metrics div span{font-size:.88rem;color:#c9d4ff}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+}
+.faq summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.7rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* 页脚 */
+.site-footer{background:#141b33;color:#c7cfe6;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#9fa9c6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.8rem;color:#7f89a8;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:0 8px 20px rgba(44,75,214,.4);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,14px);
+  background:#141b33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:80;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.4rem 0}
+  .nav-toggle{display:block}
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(23,35,90,.12);display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{padding:.7rem .6rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{flex-direction:column;gap:.5rem}
+  .news-date{border-right:0;border-bottom:1px solid var(--line);padding:0 0 .4rem;width:100%;text-align:left}
+  .hero-stats{gap:1.2rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"一特美国片",
+  "url":"https://www.yiteamericanfilm.example/",
+  "description":"一特美国片专注跨境影片制作与美式风格短片创意，提供品牌片库、案例解析、拍摄流程与行业资讯。",
+  "foundingDate":"2026-01-08",
+  "areaServed":"CN",
+  "knowsAbout":["美国片","美国片制作","品牌影像","跨境短片"],
+  "contactPoint":{"@type":"ContactPoint","contactType":"客户服务","email":"hello@yiteamericanfilm.example"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo">一特美国片</a>
+    <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false">☰ 菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">片库案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#notes">行业笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">跨境影片 · 美式质感 · 品牌故事</span>
+        <h1>一特美国片，把品牌故事拍成有呼吸感的美国片</h1>
+        <p>从洛杉矶的自然光街景拍到纽约的窗边长镜，一特美国片用美式叙事节奏与真实现场感，为品牌打造跨文化也能读懂的品牌影像。片库持续更新，案例全程可查。</p>
+        <div class="btn-row">
+          <a href="#works" class="btn btn-primary">浏览片库案例</a>
+          <a href="#contact" class="btn btn-ghost">获取拍摄方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>260+</strong><span>已交付成片</span></div>
+          <div><strong>18</strong><span>合作拍摄城市</span></div>
+          <div><strong>4.9</strong><span>客户平均评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="一特美国片团队在户外使用电影器材拍摄美式风格品牌短片的现场画面">
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2>一特美国片片库</h2>
+        <p>每一支美国片都围绕真实场景拍摄：公路、咖啡馆、仓库、社区球场。可按类型筛选，也可关键词检索。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索片名或拍摄城市，如：洛杉矶、咖啡" aria-label="搜索片库案例">
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="品牌">品牌片</button>
+          <button class="chip" data-cat="人物">人物片</button>
+          <button class="chip" data-cat="产品">产品片</button>
+          <button class="chip" data-cat="纪录">纪录短章</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="worksGrid">
+
+        <article class="card" data-cat="品牌" data-text="洛杉矶 咖啡 清晨 日出 街景">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="洛杉矶清晨咖啡馆窗边的手冲咖啡与街景，一特美国片品牌片拍摄场景"></div>
+          <div class="card-body">
+            <span class="badge">品牌片</span>
+            <h3>《清晨六点的洛杉矶》</h3>
+            <p>以一杯手冲咖啡串联日出前的街区节奏，用自然光完成整支美国片的情绪铺垫。</p>
+            <div class="card-actions">
+              <button class="mini like-btn">♡ 赞 <span>128</span></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物" data-text="纽约 纽约街 长镜 人物 通勤">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" alt="纽约街头人物通勤长镜画面，一特美国片人物片取景"></div>
+          <div class="card-body">
+            <span class="badge">人物片</span>
+            <h3>《七分钟的通勤》</h3>
+            <p>一镜到底跟随一位灯具设计师穿过地铁与天桥，呈现城市里安静的坚持。</p>
+            <div class="card-actions">
+              <button class="mini like-btn">♡ 赞 <span>96</span></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="产品" data-text="旧金山 仓库 产品 细节 机械">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="旧金山仓库内机械产品细节特写，一特美国片产品片拍摄设备"></div>
+          <div class="card-body">
+            <span class="badge">产品片</span>
+            <h3>《金属的第二个清晨》</h3>
+            <p>在仓库的光影里放大产品纹理，让结构之美成为美国片最直接的表达。</p>
+            <div class="card-actions">
+              <button class="mini like-btn">♡ 赞 <span>74</span></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-text="芝加哥 社区 篮球 纪录片 少年">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="芝加哥社区篮球场少年训练的纪实画面，一特美国片纪录短章"></div>
+          <div class="card-body">
+            <span class="badge">纪录短章</span>
+            <h3>《篮筐下的下午》</h3>
+            <p>跟拍社区球队的一周训练，用纪实质感讲述坚持与友谊，献给每位看客。</p>
+            <div class="card-actions">
+              <button class="mini like-btn">♡ 赞 <span>143</span></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌" data-text="西雅图 咖啡 雨 窗 品牌 品牌片">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=70" alt="西雅图雨天窗边咖啡杯与街灯，一特美国片品牌片取景"></div>
+          <div class="card-body">
+            <span class="badge">品牌片</span>
+            <h3>《雨落在窗上》</h3>
+            <p>以雨声为节拍，把一场品牌发布拍成细腻的美国片，强调陪伴与耐心。</p>
+            <div class="card-actions">
+              <button class="mini like-btn">♡ 赞 <span>88</span></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物" data-text="迈阿密 海岸 公路 人物 日落">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="迈阿密海岸公路日落时分的拍摄场景，一特美国片人物片"></div>
+          <div class="card-body">
+            <span class="badge">人物片</span>
+            <h3>《沿着海岸开下去》</h3>
+            <p>公路与日落构成主角的内心背景，一特美国片用宽阔构图讲一位冲浪教练的转折。</p>
+            <div class="card-actions">
+              <button class="mini like-btn">♡ 赞 <span>111</span></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的案例，换个关键词试试，或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <section id="process" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>一支美国片是怎样被完成的</h2>
+        <p>从选题到交付，一特美国片坚持每个环节都有可核查的文档与现场记录，让品牌方随时掌握进度。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>选题与脚本</h3>
+          <p>先确定故事内核，再打磨画面语言。脚本阶段会同步确认拍摄城市与季节窗口，避免风格偏移。</p>
+        </div>
+        <div class="step">
+          <h3>勘景与分镜</h3>
+          <p>团队实地确认光线方向、路口人流与噪音条件，并绘制分镜，让美国片的节奏在开拍前就清晰。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>以自然光与轻量器材为主，尊重现场的真实反应，保留即兴瞬间，这是美式质感的重要来源。</p>
+        </div>
+        <div class="step">
+          <h3>剪辑与交付</h3>
+          <p>剪辑、调色、声音三层同步推进，交付横竖版及不同时长版本，方便品牌在各平台直接投放。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>一特美国片行业笔记</h2>
+        <p>关于美国片拍摄、跨境协作与影像趋势的观察记录，持续更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026<br>12-18</div>
+          <div>
+            <h3>自然光为什么依然是美国片的底色</h3>
+            <p>近期多支品牌片不约而同减少了补光设备，转而等待窗口光与阴天散射。这种做法对拍摄时间要求更高，却让画面更接近日常记忆，也让美国片的可信度更强。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026<br>11-27</div>
+          <div>
+            <h3>跨境拍摄中的时差协作经验</h3>
+            <p>一特美国片在十八座城市执行过拍摄，形成了标准化的勘景清单与远程监看流程。品牌方不必到场也能逐镜确认，减少反复沟通带来的成本。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026<br>10-09</div>
+          <div>
+            <h3>短片时长正在变短，但信息不能变薄</h3>
+            <p>十五秒的美国片同样需要完整情绪弧线，做法是压缩铺垫而非删掉动机。我们在剪辑阶段会保留一个沉默的停顿，让观众自己补完故事。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="metrics">
+        <div><strong>260+</strong><span>累计交付美国片</span></div>
+        <div><strong>72h</strong><span>平均首版粗剪周期</span></div>
+        <div><strong>18</strong><span>可拍摄城市</span></div>
+        <div><strong>4.9/5</strong><span>客户复购评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>合作前常被问到的问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>一特美国片的拍摄周期一般多久？</summary>
+          <p>从脚本确认到成片交付通常需要三到五周。勘景与拍摄各占两到三天，剪辑与调色约一周。若涉及多个城市外景，时间会相应顺延，我们会在排期表上标注每个节点。</p>
+        </details>
+        <details>
+          <summary>品牌方需要提前准备什么材料？</summary>
+          <p>建议先明确希望传达的三句话核心信息，并列出忌讳的表达方式。视觉上可提供既有品牌指南、颜色与字体规范，我们会把这些约束转化为美国片的镜头语言。</p>
+        </details>
+        <details>
+          <summary>是否支持只买断素材、不买成片？</summary>
+          <p>支持。片库中的部分案例提供原始素材授权，按镜头时长计费。若需要二创，我们也可协助完成方向性剪辑建议，确保素材被使用时风格仍然统一。</p>
+        </details>
+        <details>
+          <summary>成片会提供哪些版本？</summary>
+          <p>标准交付包含横版主片、竖版九比十六短版、六秒与十五秒剪辑，以及无字幕版本。所有版本均附调色参考帧，方便后续延展使用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>一起制作下一支美国片</h2>
+        <p>留下需求，一特美国片会在两个工作日内回复拍摄方案与预算区间。也欢迎先浏览片库，找到风格相近的参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card" style="padding:1.4rem 1.5rem">
+          <h3>需求信息</h3>
+          <p>邮件：hello@yiteamericanfilm.example<br>电话：400-000-2612<br>工作时段：周一至周六 9:30–19:30</p>
+          <p>可在邮件中写明：品牌名称、希望拍摄的城市、理想时长与上线时间，我们会据此给出对应方案。</p>
+          <div class="card-actions">
+            <button class="mini" id="copyLink">复制本页链接</button>
+            <button class="mini" id="shareBtn">分享给同事</button>
+          </div>
+        </article>
+        <article class="card" style="padding:1.4rem 1.5rem">
+          <h3>我们的拍摄偏好</h3>
+          <p>偏爱清晨与黄昏的自然光，偏好真实人物而非摆拍。片段之间留出呼吸感，用环境声代替旁白解说，让美国片的质感从现场自然生长出来。</p>
+          <p>如果你的品牌也想用这种方式讲述，欢迎和我们聊聊。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一特美国片</h3>
+        <p>专注跨境影片制作与美式风格短片创意，以片库案例与稳定流程，帮助品牌用真实质感表达故事。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#works">片库案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#notes">行业笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务城市</h3>
+        <ul>
+          <li>洛杉矶 · 纽约 · 旧金山</li>
+          <li>芝加哥 · 西雅图 · 迈阿密</li>
+          <li>奥斯汀 · 波士顿 · 亚特兰大</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一特美国片 · 保留所有权利</span>
+      <span>美国片制作 · 品牌影像 · 跨境短片</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 搜索 + 标签筛选
+  var cardsElems=Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var input=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#chips .chip');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var visible=0;
+    cardsElems.forEach(function(card){
+      var catOk=(currentCat==='all')||card.dataset.cat===currentCat;
+      var txt=(card.dataset.text+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||txt.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var val=parseInt(num.textContent,10);
+      var liked=btn.classList.toggle('active');
+      num.textContent=liked?val+1:val-1;
+      btn.firstChild.nodeValue=liked?'♥ 已赞 ':'♡ 赞 ';
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  // 复制链接 / 分享
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      document.execCommand('copy');document.body.removeChild(t);
+      showToast('链接已复制');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'一特美国片',url:window.location.href}).catch(function(){});
+    }else{
+      showToast('请复制链接分享给同事');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
